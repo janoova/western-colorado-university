@@ -5,7 +5,7 @@ import StyledComponentsRegistry from "@/lib/registry";
 import GlobalStyles from "@/styles/GlobalStyles";
 import VisualEditingControls from "@/components/wrappers/VisualEditingControls";
 import NextTopLoader from "nextjs-toploader";
-import { Outfit } from "next/font/google";
+import { Roboto } from "next/font/google";
 import HeadingTagsDisplay from "@/components/wrappers/HeadingTagsDisplay";
 import SmoothScrollHandler from "@/components/wrappers/SmoothScrollHandler";
 import RouteSubmenuReset from "@/components/wrappers/RouteSubmenuReset";
@@ -23,9 +23,9 @@ import { getSiteSettings } from "@/sanity/utils/queries";
 import Script from "next/script";
 import { RecaptchaProvider } from "@/components/wrappers/RecaptchaProvider";
 
-const globalFont = Outfit({
+const globalFont = Roboto({
   subsets: ["latin"],
-  weight: ["400", "700"],
+  weight: ["400", "500", "700"],
   display: "swap",
   variable: "--t-font-family--outfit",
 });
@@ -34,7 +34,7 @@ export async function generateMetadata() {
   const siteSettings = await getSiteSettings();
   const base = {
     metadataBase: new URL(
-      process.env.NEXT_PUBLIC_BASE_URL || "https://example.com"
+      process.env.NEXT_PUBLIC_BASE_URL || "https://example.com",
     ),
   };
   if (siteSettings?.disable_indexing) {

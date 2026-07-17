@@ -51,10 +51,10 @@ export const DarkTheme = css`
     --t-box-shadow-2xl: 0px 24px 48px -12px rgba(0, 0, 0, 0.65);
     --t-box-shadow-3xl: 0px 32px 64px -12px rgba(0, 0, 0, 0.6);
     // Brand colors — kept similar, optimized for dark mode
-    --t-primary-branding-color: #ff4800;
-    --t-primary-branding-hover-color: #df4204ff;
-    --t-secondary-branding-color: #03272a;
-    --t-secondary-branding-hover-color: #011618ff;
+    --t-primary-branding-color: #a71930;
+    --t-primary-branding-hover-color: #911930;
+    --t-secondary-branding-color: #2b3438;
+    --t-secondary-branding-hover-color: #2b3438;
   }
 
   .dark {
@@ -97,10 +97,10 @@ export const AdditionalStyles = css``;
 export const BrandingTheme = css`
   :root {
     // Theme colors
-    --t-primary-branding-color: #ff4800;
-    --t-primary-branding-hover-color: #df4204ff;
-    --t-secondary-branding-color: #03272a;
-    --t-secondary-branding-hover-color: #011618ff;
+    --t-primary-branding-color: #a71930;
+    --t-primary-branding-hover-color: #911930;
+    --t-secondary-branding-color: #2b3438;
+    --t-secondary-branding-hover-color: #2b3438;
     // Buttons
     --t-button-padding: 0.575rem 1.7rem;
     --t-button-padding-large: 0.75rem 1.7rem;
