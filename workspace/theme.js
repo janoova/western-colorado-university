@@ -204,7 +204,7 @@ export const BrandingTheme = css`
     --t-box-shadow-3xl: 0px 32px 64px -12px rgba(16, 24, 40, 0.14);
     // Misc
     --t-border-color: #eee;
-    --t-light-background-color: #fffaf7;
+    --t-light-background-color: #fff8f9;
     --t-light-text-color: #686868;
     --t-global-card-border-radius: 16px;
     --t-global-image-border-radius: 16px;
